@@ -18,6 +18,7 @@ import errorHandler from "./middleware/errorMiddleware.js";
 const app = express();
 const port = process.env.PORT || 5000;
 
+<<<<<<< HEAD
 const allowedOrigins = [
   "https://circu-trade.vercel.app",  // NO trailing slash
   "https://circutrade.onrender.com"
@@ -40,6 +41,10 @@ app.use(cors({
       callback(new Error("Not allowed by CORS"));
     }
   },
+=======
+app.use(cors({
+  origin: "https://circu-trade-c7a1.vercel.app/",
+>>>>>>> 50a3795 (v)
   credentials: true
 }));
 app.use(express.json({ limit: "15mb" }));

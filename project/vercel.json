@@ -1,6 +1,10 @@
 
 
 {
+<<<<<<< HEAD
+=======
+  
+>>>>>>> 50a3795 (v)
   "buildCommand": "npm run build",
   "outputDirectory": "client/dist",
   "rewrites": [
